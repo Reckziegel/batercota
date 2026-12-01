@@ -105,6 +105,7 @@ check_futures_quantity_changes <- function(
 }
 
 
+
 futures_quantity_holdings <- function(position, side) {
   side <- match.arg(side, c("previous", "current"))
 
@@ -172,20 +173,51 @@ futures_quantity_holdings <- function(position, side) {
       )
   }
 
-  valid_isins <- holdings$isin[
-    !is.na(holdings$isin)
-  ]
-
-  if (anyDuplicated(valid_isins) > 0L) {
-    cli::cli_abort(
-      "Existem ISINs duplicados nos futuros da
-       posição {.val {side}}."
+  identified <- holdings |>
+    dplyr::filter(!is.na(.data$isin)) |>
+    dplyr::group_by(.data$isin) |>
+    dplyr::summarise(
+      contract = dplyr::first(.data$contract),
+      quantity = if (all(is.finite(.data$quantity))) {
+        sum(.data$quantity)
+      } else {
+        NA_real_
+      },
+      adjustment = if (all(is.finite(.data$adjustment))) {
+        sum(.data$adjustment)
+      } else {
+        NA_real_
+      },
+      source_file = dplyr::first(.data$source_file),
+      source_line = dplyr::first(.data$source_line),
+      record_number = dplyr::first(.data$record_number),
+      source_lines = paste(
+        .data$source_line,
+        collapse = ", "
+      ),
+      record_numbers = paste(
+        .data$record_number,
+        collapse = ", "
+      ),
+      n_records = dplyr::n(),
+      .groups = "drop"
     )
-  }
 
-  holdings |>
+  unidentified <- holdings |>
+    dplyr::filter(is.na(.data$isin)) |>
+    dplyr::mutate(
+      source_lines = as.character(.data$source_line),
+      record_numbers = as.character(.data$record_number),
+      n_records = 1L
+    )
+
+  dplyr::bind_rows(
+    identified,
+    unidentified
+  ) |>
     dplyr::rename_with(
       .fn = ~ paste0(.x, "_", side),
       .cols = -dplyr::all_of("isin")
     )
 }
+
