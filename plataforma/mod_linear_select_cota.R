@@ -77,11 +77,26 @@ xp_cota_read_xml <- function(path, reference_date) {
     stop("Data-base inconsistente no XML.", call. = FALSE)
   }
 
+
+  future_nodes <- xml2::xml_find_all(
+    document,
+    "/arquivoposicao_4_01/fundo/futuros/vlajuste"
+  )
+
+  future_adjustment_xml <- sum(
+    xp_cota_number(
+      xml2::xml_text(future_nodes),
+      "vlajuste"
+    )
+  )
+
+
   list(
     date = date,
     nav = xp_cota_number(field("patliq"), "patliq"),
     unit_value = xp_cota_number(field("valorcota"), "valorcota"),
-    shares = xp_cota_number(field("quantidade"), "quantidade")
+    shares = xp_cota_number(field("quantidade"), "quantidade"),
+    future_adjustment_xml = future_adjustment_xml
   )
 }
 
@@ -236,20 +251,14 @@ xp_cota_read_portfolio <- function(path, reference_date) {
     dplyr::summarise(value = sum(.data$value)) |>
     dplyr::pull(.data$value)
 
-  if (abs(future_adjustment - provisioned_adjustment) > 0.01) {
-    stop(
-      "O ajuste de futuros diverge das contas a pagar/receber.",
-      call. = FALSE
-    )
-  }
-
   list(
     nav = nav_values[[1L]],
     funds = funds,
     bonds = bonds,
     accounts = accounts,
     cash = cash,
-    future_adjustment = future_adjustment
+    future_adjustment = future_adjustment,
+    future_provision = provisioned_adjustment
   )
 }
 
@@ -393,6 +402,39 @@ xp_cota_calculate <- function(
     current_portfolio_path,
     current_date
   )
+
+
+  future_checks <- tibble::tibble(
+    date = c(previous_date, current_date),
+    xml_adjustment = c(
+      previous_xml$future_adjustment_xml,
+      current_xml$future_adjustment_xml
+    ),
+    portfolio_provision = c(
+      previous$future_provision,
+      current$future_provision
+    )
+  ) |>
+    dplyr::mutate(
+      difference = .data$portfolio_provision -
+        .data$xml_adjustment
+    )
+
+  if (any(abs(future_checks$difference) > 0.01)) {
+    divergent_dates <- future_checks |>
+      dplyr::filter(abs(.data$difference) > 0.01) |>
+      dplyr::pull(.data$date) |>
+      format("%d/%m/%Y")
+
+    stop(
+      paste(
+        "A provisão líquida de futuros diverge do XML em:",
+        paste(divergent_dates, collapse = ", ")
+      ),
+      call. = FALSE
+    )
+  }
+
 
   if (
     abs(previous$nav - previous_xml$nav) > 0.01 ||

@@ -438,7 +438,7 @@ xp_parse_positions <- function(raw, lines) {
 
   total <- xp_unique_line(
     lines,
-    "^Total na Instituição ",
+    stringr::fixed("Total na Instituição"),
     "total consolidado"
   )
 
