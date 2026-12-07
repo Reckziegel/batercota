@@ -353,4 +353,26 @@ test_that("XP statement rejects invalid paths and number formats", {
   )
 })
 
+test_that("XP statement identifies totals with watermark fragments", {
+  raw <- xp_read_tokens(
+    path = xp_statement_fixture("12"),
+    source_name = "extrato.pdf"
+  )
 
+  lines <- xp_reconstruct_lines(raw)
+
+  contaminated_lines <- lines |>
+    dplyr::mutate(
+      text = dplyr::if_else(
+        stringr::str_detect(.data$text, "^Total na Instituição "),
+        paste(":41 8-0", .data$text),
+        .data$text
+      )
+    )
+
+  expected <- xp_parse_positions(raw, lines)
+  result <- xp_parse_positions(raw, contaminated_lines)
+
+  expect_identical(result, expected)
+  expect_equal(result$totals$total_gross, 1278079.29)
+})
