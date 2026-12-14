@@ -1,0 +1,297 @@
+<?xml version='1.0'?>
+
+<arquivoposicao_4_01>
+<fundo>
+	<header>
+ 		<isin>BRXXXXXXXX00</isin>
+ 		<cnpj>57593831000131</cnpj>
+ 		<nome>XP - RETA - LINEAR SELECT FIM CP</nome>
+ 		<dtposicao>20261202</dtposicao>
+ 		<nomeadm>XP INVESTIMENTOS CORRETORA DE CAMBIO TITULOS</nomeadm>
+ 		<cnpjadm>02332886000104</cnpjadm>
+ 		<nomegestor>RETA ASSET LTDA.</nomegestor>
+ 		<cnpjgestor>51004498000100</cnpjgestor>
+ 		<nomecustodiante>S3 CACEIS BRASIL DTVM</nomecustodiante>
+ 		<cnpjcustodiante>62318407000119</cnpjcustodiante>
+ 		<valorcota>1.327633540</valorcota>
+ 		<quantidade>42277036.552187600</quantidade>
+ 		<patliq>56128411.84</patliq>
+ 		<valorativos>51316866.21</valorativos>
+ 		<valorreceber>5416391.77</valorreceber>
+ 		<valorpagar>287341.41</valorpagar>
+ 		<vlcotasemitir>0.00</vlcotasemitir>
+ 		<vlcotasresgatar>317504.32</vlcotasresgatar>
+ 		<codanbid>180797</codanbid>
+ 		<tipofundo>229</tipofundo>
+ 		<nivelrsc></nivelrsc>
+ 	</header>
+ 	<caixa>
+ 		<isininstituicao>BRSTDB</isininstituicao>
+ 		<tpconta>D</tpconta>
+ 		<saldo>3209.92</saldo>
+ 		<nivelrsc>BB</nivelrsc>
+ 	</caixa>
+ 	<cotas>
+ 		<isin>BR025WCTF016</isin>
+ 		<cnpjfundo>32990051000102</cnpjfundo>
+ 		<qtdisponivel>431487.707345320</qtdisponivel>
+ 		<qtgarantia>0.000000000</qtgarantia>
+ 		<puposicao>2.26511920</puposicao>
+ 		<tributos>0.00</tributos>
+ 		<nivelrsc>BB</nivelrsc> 	</cotas> 	<cotas>
+ 		<isin>BR02RKCTF009</isin>
+ 		<cnpjfundo>34431610000161</cnpjfundo>
+ 		<qtdisponivel>1041783.197914290</qtdisponivel>
+ 		<qtgarantia>0.000000000</qtgarantia>
+ 		<puposicao>2.25710316</puposicao>
+ 		<tributos>0.00</tributos>
+ 		<nivelrsc>BB</nivelrsc> 	</cotas> 	<cotas>
+ 		<isin>BR0381CTF006</isin>
+ 		<cnpjfundo>35378376000119</cnpjfundo>
+ 		<qtdisponivel>14625.393229109</qtdisponivel>
+ 		<qtgarantia>0.000000000</qtgarantia>
+ 		<puposicao>209.63508750</puposicao>
+ 		<tributos>0.00</tributos>
+ 		<nivelrsc>BB</nivelrsc> 	</cotas> 	<cotas>
+ 		<isin>BR06JPCTF006</isin>
+ 		<cnpjfundo>29250121000173</cnpjfundo>
+ 		<qtdisponivel>1349166.721265570</qtdisponivel>
+ 		<qtgarantia>0.000000000</qtgarantia>
+ 		<puposicao>2.27164070</puposicao>
+ 		<tributos>0.00</tributos>
+ 		<nivelrsc>BB</nivelrsc> 	</cotas> 	<cotas>
+ 		<isin>BR07LLCTF009</isin>
+ 		<cnpjfundo>37525998000158</cnpjfundo>
+ 		<qtdisponivel>829839.094100620</qtdisponivel>
+ 		<qtgarantia>0.000000000</qtgarantia>
+ 		<puposicao>18.63652229</puposicao>
+ 		<tributos>0.00</tributos>
+ 		<nivelrsc>BB</nivelrsc> 	</cotas> 	<cotas>
+ 		<isin>BR09NSCTF022</isin>
+ 		<cnpjfundo>39487617000119</cnpjfundo>
+ 		<qtdisponivel>1265341.757078320</qtdisponivel>
+ 		<qtgarantia>0.000000000</qtgarantia>
+ 		<puposicao>1.91031051</puposicao>
+ 		<tributos>0.00</tributos>
+ 		<nivelrsc>BB</nivelrsc> 	</cotas> 	<cotas>
+ 		<isin>BR0B5WCTF001</isin>
+ 		<cnpjfundo>43121036000136</cnpjfundo>
+ 		<qtdisponivel>4721.569153248</qtdisponivel>
+ 		<qtgarantia>0.000000000</qtgarantia>
+ 		<puposicao>207.10755400</puposicao>
+ 		<tributos>0.00</tributos>
+ 		<nivelrsc>BB</nivelrsc> 	</cotas> 	<cotas>
+ 		<isin>BR0C34CTF002</isin>
+ 		<cnpjfundo>45683300000150</cnpjfundo>
+ 		<qtdisponivel>567.411949889</qtdisponivel>
+ 		<qtgarantia>0.000000000</qtgarantia>
+ 		<puposicao>184.25983598</puposicao>
+ 		<tributos>0.00</tributos>
+ 		<nivelrsc>BB</nivelrsc> 	</cotas> 	<cotas>
+ 		<isin>BR0DHBCTF002</isin>
+ 		<cnpjfundo>47640954000122</cnpjfundo>
+ 		<qtdisponivel>1250071.111475660</qtdisponivel>
+ 		<qtgarantia>0.000000000</qtgarantia>
+ 		<puposicao>1.76299596</puposicao>
+ 		<tributos>0.00</tributos>
+ 		<nivelrsc>BB</nivelrsc> 	</cotas> 	<cotas>
+ 		<isin>BR0E6MCTF007</isin>
+ 		<cnpjfundo>47936719000100</cnpjfundo>
+ 		<qtdisponivel>1011960.874533020</qtdisponivel>
+ 		<qtgarantia>0.000000000</qtgarantia>
+ 		<puposicao>1.75934050</puposicao>
+ 		<tributos>0.00</tributos>
+ 		<nivelrsc>BB</nivelrsc> 	</cotas> 	<cotas>
+ 		<isin>BR0F37CTF008</isin>
+ 		<cnpjfundo>49983891000132</cnpjfundo>
+ 		<qtdisponivel>727.878085039</qtdisponivel>
+ 		<qtgarantia>0.000000000</qtgarantia>
+ 		<puposicao>1754.34625173</puposicao>
+ 		<tributos>0.00</tributos>
+ 		<nivelrsc>BB</nivelrsc> 	</cotas> 	<cotas>
+ 		<isin>BR0FMDCTF003</isin>
+ 		<cnpjfundo>50716952000184</cnpjfundo>
+ 		<qtdisponivel>0.003716768</qtdisponivel>
+ 		<qtgarantia>0.000000000</qtgarantia>
+ 		<puposicao>1.64857130</puposicao>
+ 		<tributos>0.00</tributos>
+ 		<nivelrsc>BB</nivelrsc> 	</cotas> 	<cotas>
+ 		<isin>BRATS8CTF004</isin>
+ 		<cnpjfundo>20441301000168</cnpjfundo>
+ 		<qtdisponivel>296350.276645520</qtdisponivel>
+ 		<qtgarantia>0.000000000</qtgarantia>
+ 		<puposicao>4.86553418</puposicao>
+ 		<tributos>0.00</tributos>
+ 		<nivelrsc>BB</nivelrsc> 	</cotas> 	<cotas>
+ 		<isin>BRFXP9CTF004</isin>
+ 		<cnpjfundo>22003930000131</cnpjfundo>
+ 		<qtdisponivel>1107834.706258590</qtdisponivel>
+ 		<qtgarantia>0.000000000</qtgarantia>
+ 		<puposicao>3.33729981</puposicao>
+ 		<tributos>0.00</tributos>
+ 		<nivelrsc>BB</nivelrsc> 	</cotas> 	<cotas>
+ 		<isin>BRXPT4CTF009</isin>
+ 		<cnpjfundo>26559284000144</cnpjfundo>
+ 		<qtdisponivel>3990569.315827890</qtdisponivel>
+ 		<qtgarantia>0.000000000</qtgarantia>
+ 		<puposicao>2.38905983</puposicao>
+ 		<tributos>0.00</tributos>
+ 		<nivelrsc>BB</nivelrsc> 	</cotas> 	<cotas>
+ 		<isin>BRXPT5CTF006</isin>
+ 		<cnpjfundo>27227796000176</cnpjfundo>
+ 		<qtdisponivel>46522.462231088</qtdisponivel>
+ 		<qtgarantia>0.000000000</qtgarantia>
+ 		<puposicao>2.53423607</puposicao>
+ 		<tributos>0.00</tributos>
+ 		<nivelrsc>BB</nivelrsc> 	</cotas> 	<cotas>
+ 		<isin>BRXXXXXXXXXX</isin>
+ 		<cnpjfundo>42260903000151</cnpjfundo>
+ 		<qtdisponivel>1358540.877408020</qtdisponivel>
+ 		<qtgarantia>0.000000000</qtgarantia>
+ 		<puposicao>2.08843930</puposicao>
+ 		<tributos>0.00</tributos>
+ 		<nivelrsc>BB</nivelrsc> 	</cotas> 	<outrasdespesas>
+ 		<coddesp>13</coddesp>
+ 		<valor>710.64</valor> 	</outrasdespesas> 	<outrasdespesas>
+ 		<coddesp>15</coddesp>
+ 		<valor>983.57</valor> 	</outrasdespesas> 	<provisao>
+ 		<codprov>12</codprov>
+ 		<credeb>C</credeb>
+ 		<dt>20261218</dt>
+ 		<valor>118.74</valor>
+ 	</provisao>
+ 	<provisao>
+ 		<codprov>13</codprov>
+ 		<credeb>D</credeb>
+ 		<dt>20261207</dt>
+ 		<valor>593.28</valor>
+ 	</provisao>
+ 	<provisao>
+ 		<codprov>14</codprov>
+ 		<credeb>C</credeb>
+ 		<dt>20261231</dt>
+ 		<valor>1542.58</valor>
+ 	</provisao>
+ 	<provisao>
+ 		<codprov>15</codprov>
+ 		<credeb>D</credeb>
+ 		<dt>20261207</dt>
+ 		<valor>983.57</valor>
+ 	</provisao>
+ 	<provisao>
+ 		<codprov>15</codprov>
+ 		<credeb>D</credeb>
+ 		<dt>20270108</dt>
+ 		<valor>102.96</valor>
+ 	</provisao>
+ 	<provisao>
+ 		<codprov>16</codprov>
+ 		<credeb>D</credeb>
+ 		<dt>20261214</dt>
+ 		<valor>0.11</valor>
+ 	</provisao>
+ 	<provisao>
+ 		<codprov>25</codprov>
+ 		<credeb>C</credeb>
+ 		<dt>20261203</dt>
+ 		<valor>764891.28</valor>
+ 	</provisao>
+ 	<provisao>
+ 		<codprov>34</codprov>
+ 		<credeb>D</credeb>
+ 		<dt>20260608</dt>
+ 		<valor>1233.12</valor>
+ 	</provisao>
+ 	<provisao>
+ 		<codprov>34</codprov>
+ 		<credeb>D</credeb>
+ 		<dt>20261207</dt>
+ 		<valor>22537.36</valor>
+ 	</provisao>
+ 	<provisao>
+ 		<codprov>34</codprov>
+ 		<credeb>D</credeb>
+ 		<dt>20270108</dt>
+ 		<valor>2359.16</valor>
+ 	</provisao>
+ 	<provisao>
+ 		<codprov>35</codprov>
+ 		<credeb>D</credeb>
+ 		<dt>20251205</dt>
+ 		<valor>0.01</valor>
+ 	</provisao>
+ 	<provisao>
+ 		<codprov>35</codprov>
+ 		<credeb>D</credeb>
+ 		<dt>20260108</dt>
+ 		<valor>34.97</valor>
+ 	</provisao>
+ 	<provisao>
+ 		<codprov>35</codprov>
+ 		<credeb>D</credeb>
+ 		<dt>20260608</dt>
+ 		<valor>0.24</valor>
+ 	</provisao>
+ 	<provisao>
+ 		<codprov>35</codprov>
+ 		<credeb>D</credeb>
+ 		<dt>20260707</dt>
+ 		<valor>37.79</valor>
+ 	</provisao>
+ 	<provisao>
+ 		<codprov>35</codprov>
+ 		<credeb>D</credeb>
+ 		<dt>20261207</dt>
+ 		<valor>3.49</valor>
+ 	</provisao>
+ 	<provisao>
+ 		<codprov>35</codprov>
+ 		<credeb>D</credeb>
+ 		<dt>20261230</dt>
+ 		<valor>0.24</valor>
+ 	</provisao>
+ 	<provisao>
+ 		<codprov>35</codprov>
+ 		<credeb>D</credeb>
+ 		<dt>20270108</dt>
+ 		<valor>610.36</valor>
+ 	</provisao>
+ 	<provisao>
+ 		<codprov>35</codprov>
+ 		<credeb>D</credeb>
+ 		<dt>20281229</dt>
+ 		<valor>0.01</valor>
+ 	</provisao>
+ 	<provisao>
+ 		<codprov>46</codprov>
+ 		<credeb>D</credeb>
+ 		<dt>20261203</dt>
+ 		<valor>176.62</valor>
+ 	</provisao>
+ 	<provisao>
+ 		<codprov>47</codprov>
+ 		<credeb>C</credeb>
+ 		<dt>20261203</dt>
+ 		<valor>3855419.68</valor>
+ 	</provisao>
+ 	<provisao>
+ 		<codprov>47</codprov>
+ 		<credeb>C</credeb>
+ 		<dt>20261203</dt>
+ 		<valor>794419.49</valor>
+ 	</provisao>
+ 	<provisao>
+ 		<codprov>47</codprov>
+ 		<credeb>D</credeb>
+ 		<dt>20261203</dt>
+ 		<valor>257974.81</valor>
+ 	</provisao>
+ 	<provisao>
+ 		<codprov>47</codprov>
+ 		<credeb>D</credeb>
+ 		<dt>20261203</dt>
+ 		<valor>693.31</valor>
+ </provisao>
+</fundo>
+
+</arquivoposicao_4_01>
